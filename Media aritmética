@@ -1,0 +1,6 @@
+$nota1 = readline("digite suas 3 notas ");
+$nota2 = readline();
+$nota3 = readline();
+$media = ($nota1 + $nota2 + $nota3) / 3;
+
+printf ("%.2f", $media);
