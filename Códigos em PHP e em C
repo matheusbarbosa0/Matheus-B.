@@ -1,0 +1,2 @@
+$nome = 'Matheus';
+echo 'Ola '.$nome.'! Bem vindo ao aprendizado de PHP';
