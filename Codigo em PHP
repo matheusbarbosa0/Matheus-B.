@@ -1,0 +1,4 @@
+$numero1 = readline("digite dois numeros\n");
+$numero2 = readline();
+$soma = $numero1 + $numero2;
+echo "A soma dos valores ". $numero1." e ".$numero2." resulta em ".$soma;
